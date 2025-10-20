@@ -12,16 +12,16 @@ EXPOSE 8081
 FROM mcr.microsoft.com/dotnet/sdk:9.0 AS build
 ARG BUILD_CONFIGURATION=Release
 WORKDIR /src
-COPY ["chatwootwebhook/chatwootwebhook.csproj", "chatwootwebhook/"]
-RUN dotnet restore "./chatwootwebhook/chatwootwebhook.csproj"
+COPY ["chatwootwebhook.csproj", "chatwootwebhook/"]
+RUN dotnet restore "chatwootwebhook/chatwootwebhook.csproj"
 COPY . .
 WORKDIR "/src/chatwootwebhook"
-RUN dotnet build "./chatwootwebhook.csproj" -c $BUILD_CONFIGURATION -o /app/build
+RUN dotnet build "chatwootwebhook.csproj" -c $BUILD_CONFIGURATION -o /app/build
 
 # Esta fase é usada para publicar o projeto de serviço a ser copiado para a fase final
 FROM build AS publish
 ARG BUILD_CONFIGURATION=Release
-RUN dotnet publish "./chatwootwebhook.csproj" -c $BUILD_CONFIGURATION -o /app/publish /p:UseAppHost=false
+RUN dotnet publish "chatwootwebhook.csproj" -c $BUILD_CONFIGURATION -o /app/publish /p:UseAppHost=false
 
 # Esta fase é usada na produção ou quando executada no VS no modo normal (padrão quando não está usando a configuração de Depuração)
 FROM base AS final
