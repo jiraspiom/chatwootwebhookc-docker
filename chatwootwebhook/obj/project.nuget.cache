@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "Ao7CkzYO/lw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\chatwootwebhook.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\jiras\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.6\\microsoft.aspnetcore.openapi.9.0.6.nupkg.sha512",
+    "C:\\Users\\jiras\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\jiras\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512",
+    "C:\\Users\\jiras\\.nuget\\packages\\scalar.aspnetcore\\2.9.0\\scalar.aspnetcore.2.9.0.nupkg.sha512"
+  ],
+  "logs": []
+}

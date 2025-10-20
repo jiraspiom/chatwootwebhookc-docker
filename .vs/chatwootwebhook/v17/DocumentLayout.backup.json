@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A076329C-F4A2-492C-98D3-B3EB86930C2D}|chatwootwebhook\\chatwootwebhook.csproj|c:\\users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A076329C-F4A2-492C-98D3-B3EB86930C2D}|chatwootwebhook\\chatwootwebhook.csproj|solutionrelative:chatwootwebhook\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A076329C-F4A2-492C-98D3-B3EB86930C2D}|chatwootwebhook\\chatwootwebhook.csproj|c:\\users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A076329C-F4A2-492C-98D3-B3EB86930C2D}|chatwootwebhook\\chatwootwebhook.csproj|solutionrelative:chatwootwebhook\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A076329C-F4A2-492C-98D3-B3EB86930C2D}|chatwootwebhook\\chatwootwebhook.csproj|c:\\users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\controllers\\webhookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A076329C-F4A2-492C-98D3-B3EB86930C2D}|chatwootwebhook\\chatwootwebhook.csproj|solutionrelative:chatwootwebhook\\controllers\\webhookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A076329C-F4A2-492C-98D3-B3EB86930C2D}|chatwootwebhook\\chatwootwebhook.csproj|c:\\users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\services\\flowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A076329C-F4A2-492C-98D3-B3EB86930C2D}|chatwootwebhook\\chatwootwebhook.csproj|solutionrelative:chatwootwebhook\\services\\flowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A076329C-F4A2-492C-98D3-B3EB86930C2D}|chatwootwebhook\\chatwootwebhook.csproj|c:\\users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\services\\iflowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A076329C-F4A2-492C-98D3-B3EB86930C2D}|chatwootwebhook\\chatwootwebhook.csproj|solutionrelative:chatwootwebhook\\services\\iflowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A076329C-F4A2-492C-98D3-B3EB86930C2D}|chatwootwebhook\\chatwootwebhook.csproj|c:\\users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\services\\chatwootservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A076329C-F4A2-492C-98D3-B3EB86930C2D}|chatwootwebhook\\chatwootwebhook.csproj|solutionrelative:chatwootwebhook\\services\\chatwootservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A076329C-F4A2-492C-98D3-B3EB86930C2D}|chatwootwebhook\\chatwootwebhook.csproj|c:\\users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\services\\ichatwootservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A076329C-F4A2-492C-98D3-B3EB86930C2D}|chatwootwebhook\\chatwootwebhook.csproj|solutionrelative:chatwootwebhook\\services\\ichatwootservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A076329C-F4A2-492C-98D3-B3EB86930C2D}|chatwootwebhook\\chatwootwebhook.csproj|c:\\users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\models\\flowresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A076329C-F4A2-492C-98D3-B3EB86930C2D}|chatwootwebhook\\chatwootwebhook.csproj|solutionrelative:chatwootwebhook\\models\\flowresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A076329C-F4A2-492C-98D3-B3EB86930C2D}|chatwootwebhook\\chatwootwebhook.csproj|c:\\users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\models\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A076329C-F4A2-492C-98D3-B3EB86930C2D}|chatwootwebhook\\chatwootwebhook.csproj|solutionrelative:chatwootwebhook\\models\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A076329C-F4A2-492C-98D3-B3EB86930C2D}|chatwootwebhook\\chatwootwebhook.csproj|c:\\users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\models\\chatwootevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A076329C-F4A2-492C-98D3-B3EB86930C2D}|chatwootwebhook\\chatwootwebhook.csproj|solutionrelative:chatwootwebhook\\models\\chatwootevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 17,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{dcc4ea97-1c0c-482b-b205-e541c0df9728}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\appsettings.json",
+              "RelativeDocumentMoniker": "chatwootwebhook\\appsettings.json",
+              "ToolTip": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\appsettings.json",
+              "RelativeToolTip": "chatwootwebhook\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-20T21:50:35.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WebhookController.cs",
+              "DocumentMoniker": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\Controllers\\WebhookController.cs",
+              "RelativeDocumentMoniker": "chatwootwebhook\\Controllers\\WebhookController.cs",
+              "ToolTip": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\Controllers\\WebhookController.cs",
+              "RelativeToolTip": "chatwootwebhook\\Controllers\\WebhookController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwC0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T21:48:20.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FlowService.cs",
+              "DocumentMoniker": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\Services\\FlowService.cs",
+              "RelativeDocumentMoniker": "chatwootwebhook\\Services\\FlowService.cs",
+              "ToolTip": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\Services\\FlowService.cs",
+              "RelativeToolTip": "chatwootwebhook\\Services\\FlowService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T21:46:53.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IFlowService.cs",
+              "DocumentMoniker": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\Services\\IFlowService.cs",
+              "RelativeDocumentMoniker": "chatwootwebhook\\Services\\IFlowService.cs",
+              "ToolTip": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\Services\\IFlowService.cs",
+              "RelativeToolTip": "chatwootwebhook\\Services\\IFlowService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T21:46:36.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChatwootService.cs",
+              "DocumentMoniker": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\Services\\ChatwootService.cs",
+              "RelativeDocumentMoniker": "chatwootwebhook\\Services\\ChatwootService.cs",
+              "ToolTip": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\Services\\ChatwootService.cs",
+              "RelativeToolTip": "chatwootwebhook\\Services\\ChatwootService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwDYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T21:45:14.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IChatwootService.cs",
+              "DocumentMoniker": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\Services\\IChatwootService.cs",
+              "RelativeDocumentMoniker": "chatwootwebhook\\Services\\IChatwootService.cs",
+              "ToolTip": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\Services\\IChatwootService.cs",
+              "RelativeToolTip": "chatwootwebhook\\Services\\IChatwootService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T21:44:57.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FlowResponse.cs",
+              "DocumentMoniker": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\Models\\FlowResponse.cs",
+              "RelativeDocumentMoniker": "chatwootwebhook\\Models\\FlowResponse.cs",
+              "ToolTip": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\Models\\FlowResponse.cs",
+              "RelativeToolTip": "chatwootwebhook\\Models\\FlowResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T21:44:22.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserSession.cs",
+              "DocumentMoniker": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\Models\\UserSession.cs",
+              "RelativeDocumentMoniker": "chatwootwebhook\\Models\\UserSession.cs",
+              "ToolTip": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\Models\\UserSession.cs",
+              "RelativeToolTip": "chatwootwebhook\\Models\\UserSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T21:44:03.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ChatwootEvent.cs",
+              "DocumentMoniker": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\Models\\ChatwootEvent.cs",
+              "RelativeDocumentMoniker": "chatwootwebhook\\Models\\ChatwootEvent.cs",
+              "ToolTip": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\Models\\ChatwootEvent.cs",
+              "RelativeToolTip": "chatwootwebhook\\Models\\ChatwootEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T21:43:36.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\Program.cs",
+              "RelativeDocumentMoniker": "chatwootwebhook\\Program.cs",
+              "ToolTip": "C:\\Users\\jiras\\source\\repos\\chatwootwebhook\\chatwootwebhook\\Program.cs",
+              "RelativeToolTip": "chatwootwebhook\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T21:42:22.302Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

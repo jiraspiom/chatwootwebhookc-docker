@@ -1,0 +1,6 @@
+@chatwootwebhook_HostAddress = http://localhost:5205
+
+GET {{chatwootwebhook_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
